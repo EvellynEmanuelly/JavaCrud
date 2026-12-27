@@ -2,7 +2,7 @@
 
 Sistema de terminal em Java para gerenciar alunos, aplicando Programação Orientada a Objetos (POO) e o padrão DAO, com persistência em SQLite. CRUD completo: inserir, listar, buscar por ID, atualizar e deletar.
 
-Projeto acadêmico desenvolvido no 5º período de Ciência da Computação (2025.1) e revisado na **v1.1.0** (limpeza da base, correções e testes — veja o [CHANGELOG](CHANGELOG.md)).
+Projeto acadêmico desenvolvido no 5º período de Ciência da Computação (2025.1) e revisado na **v1.1.0** (limpeza da base, correções e testes) e na **v1.2.0** (versão original preservada em [`legacy-v1/`](legacy-v1/) e simulador web — veja o [CHANGELOG](CHANGELOG.md)).
 
 ## 🧠 Funcionalidades
 
@@ -26,6 +26,8 @@ JavaCrud/
 │   │   └── Main.java                # Menu de terminal
 │   └── test/java/
 │       └── AlunoDAOTest.java        # Testes automatizados do DAO
+├── demo/index.html                  # Simulador web (mesma validação do Java)
+├── legacy-v1/                       # Código original da v1.0 preservado
 ├── CHANGELOG.md
 └── LICENSE
 ```
@@ -54,6 +56,12 @@ Por padrão o banco fica em `alunos.db` na pasta atual (o caminho completo apare
 ```bash
 ALUNOS_DB=/caminho/para/alunos.db mvn compile exec:java
 ```
+
+## 🌐 Simulador web
+
+Java de terminal não roda no navegador, então o portfólio traz um **simulador** do CRUD (cadastrar, listar, buscar, editar e excluir, com a mesma validação do sistema em Java e dados salvos no aparelho): https://evellynemanuelly.github.io/projetos/javacrud/
+
+Ele é uma simulação para testar o funcionamento sem instalar nada — o sistema real é este repositório, em Java + SQLite. O código do simulador fica em [`demo/index.html`](demo/index.html).
 
 ## ✅ Testes
 

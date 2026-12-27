@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.2.0 — 2026-12-27
+
+- **Legacy:** código original da v1.0 preservado em `legacy-v1/` (fontes e README original), sem os jars duplicados, arquivos compilados, banco e configurações de IDE — binários pesados/regeneráveis, com nota explicando a ausência.
+- **Simulador web** em `demo/index.html`, publicado dentro do portfólio: selo claro de simulador (o sistema real é Java + SQLite neste repositório), tabela de alunos com cadastrar/editar/excluir/buscar, validação igual à do Java (nome e curso não vazios, idade 1–120), dados salvos no aparelho com validação e alunos de exemplo fictícios.
+- Card do projeto no portfólio com imagem, botão "Abrir simulador" e descrição do CRUD completo.
+
 ## v1.1.0 — 2026-12-27
 
 Limpeza e correção da base, sem mudar a proposta do projeto (CRUD de alunos no terminal, Java + SQLite, POO e DAO).
