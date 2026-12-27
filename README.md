@@ -1,58 +1,72 @@
-# Projeto de Gerenciamento de Alunos em Java
+# JavaCrud — Gerenciamento de Alunos
 
-Este projeto foi desenvolvido com o objetivo de aplicar conceitos de Programação Orientada a Objetos (POO) em Java, utilizando um banco de dados SQLite para persistência dos dados. A aplicação permite o gerenciamento básico de informações de alunos.
+Sistema de terminal em Java para gerenciar alunos, aplicando Programação Orientada a Objetos (POO) e o padrão DAO, com persistência em SQLite. CRUD completo: inserir, listar, buscar por ID, atualizar e deletar.
+
+Projeto acadêmico desenvolvido no 5º período de Ciência da Computação (2025.1) e revisado na **v1.1.0** (limpeza da base, correções e testes — veja o [CHANGELOG](CHANGELOG.md)).
 
 ## 🧠 Funcionalidades
 
-- Cadastro de alunos
-- Listagem de alunos
-- Armazenamento persistente com SQLite
-- Arquitetura orientada a objetos
-- DAO (Data Access Object) para separação da lógica de acesso a dados
+- Inserir aluno (nome, idade e curso), devolvendo o ID gerado
+- Listar todos os alunos, ordenados por nome
+- Buscar aluno por ID
+- Atualizar aluno (deixe um campo em branco para mantê-lo)
+- Deletar aluno, com confirmação
+- Validação de entrada: letra onde espera número, nome/curso vazios e idade fora da faixa (1–120) são recusados sem derrubar o programa
+- Persistência em SQLite, com o caminho do banco exibido ao abrir
 
 ## 📁 Estrutura do Projeto
 
 ```
-ProjetoEvellyn-java/
+JavaCrud/
+├── pom.xml                          # Build Maven (baixa o driver SQLite)
 ├── src/
-│   ├── Aluno.java          # Classe modelo representando um aluno
-│   ├── AlunoDAO.java       # Classe responsável pelas operações com o banco de dados
-│   └── Main.java           # Classe principal para execução do programa
-├── alunos.db               # Banco de dados SQLite com os dados dos alunos
-├── .gitignore              # Arquivos e pastas ignorados pelo Git
-└── ProjetoEvellyn-java.iml # Arquivo de configuração do IntelliJ IDEA
+│   ├── main/java/
+│   │   ├── Aluno.java               # Classe modelo, com validação
+│   │   ├── AlunoDAO.java            # Acesso ao banco (DAO)
+│   │   └── Main.java                # Menu de terminal
+│   └── test/java/
+│       └── AlunoDAOTest.java        # Testes automatizados do DAO
+├── CHANGELOG.md
+└── LICENSE
 ```
+
+O banco `alunos.db` é criado na primeira execução e não fica versionado no Git.
 
 ## 🛠️ Tecnologias Utilizadas
 
-- Java
-- SQLite
-- IntelliJ IDEA (opcional, mas recomendado)
-- Git
+- Java 17+
+- SQLite (driver JDBC baixado pelo Maven)
+- Maven
+- JUnit 5 (testes)
 
 ## ▶️ Como Executar
 
-1. Clone este repositório:
-   ```bash
-   git clone https://github.com/seu-usuario/ProjetoEvellyn-java.git
-   cd ProjetoEvellyn-java
-   ```
+Pré-requisitos: JDK 17 ou superior e Maven.
 
-2. Abra o projeto em sua IDE Java preferida (como IntelliJ ou Eclipse).
+```bash
+git clone https://github.com/EvellynEmanuelly/JavaCrud.git
+cd JavaCrud
+mvn compile exec:java
+```
 
-3. Certifique-se de que o banco de dados `alunos.db` esteja na raiz do projeto.
+Por padrão o banco fica em `alunos.db` na pasta atual (o caminho completo aparece ao abrir). Para usar outro lugar:
 
-4. Execute a classe `Main.java`.
+```bash
+ALUNOS_DB=/caminho/para/alunos.db mvn compile exec:java
+```
 
-## 📌 Requisitos
+## ✅ Testes
 
-- JDK 11 ou superior
-- SQLite JDBC Driver (pode ser adicionado via IDE ou manualmente)
+```bash
+mvn test
+```
+
+Os testes usam um banco temporário e cobrem inserir/buscar, ordenação da listagem, linhas afetadas em atualizar/deletar, validação e leitura de entrada inválida.
 
 ## ✍️ Autoria
 
-Desenvolvido por **Evellyn Emanuelly da Silva Queiroz**  
-Curso: Ciências da Computação - UniFavip Wyden  
+Desenvolvido por **Evellyn Emanuelly da Silva Queiroz**
+Curso: Ciência da Computação - UniFavip Wyden
 Período: 5º (2025.1)
 
 ## 📄 Licença

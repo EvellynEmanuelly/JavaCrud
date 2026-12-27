@@ -1,0 +1,19 @@
+# Build
+target/
+out/
+*.class
+
+# Dependências locais (o Maven baixa o driver SQLite)
+lib/
+*.jar
+
+# Banco de dados local
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# IDE
+.idea/
+*.iml
+.vscode/
