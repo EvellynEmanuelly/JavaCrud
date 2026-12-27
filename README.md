@@ -59,7 +59,7 @@ ALUNOS_DB=/caminho/para/alunos.db mvn compile exec:java
 
 ## 🌐 Simulador web
 
-Java de terminal não roda no navegador, então o portfólio traz um **simulador** do CRUD (cadastrar, listar, buscar, editar e excluir, com a mesma validação do sistema em Java e dados salvos no aparelho): https://evellynemanuelly.github.io/projetos/javacrud/
+Java de terminal não roda no navegador, então o portfólio traz um **simulador** do CRUD (cadastrar, editar e excluir, com lista de alunos filtrável por nome, idade e curso, indicadores de quantidade de alunos e cursos, mesma validação do sistema em Java e dados salvos no aparelho): https://evellynemanuelly.github.io/projetos/javacrud/
 
 Ele é uma simulação para testar o funcionamento sem instalar nada — o sistema real é este repositório, em Java + SQLite. O código do simulador fica em [`demo/index.html`](demo/index.html).
 

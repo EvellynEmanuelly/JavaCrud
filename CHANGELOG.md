@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.2.1 — 2026-12-27
+
+- Simulador: **lista de alunos filtrável** por nome (sem acento), idade (faixa de/até — mesmo número nos dois = idade exata) e curso (lista de cursos cadastrados), filtros combináveis com botão limpar e contador de resultados.
+- Indicadores bem visíveis: total de alunos, total de cursos, alunos filtrados e cursos filtrados.
+
 ## v1.2.0 — 2026-12-27
 
 - **Legacy:** código original da v1.0 preservado em `legacy-v1/` (fontes e README original), sem os jars duplicados, arquivos compilados, banco e configurações de IDE — binários pesados/regeneráveis, com nota explicando a ausência.
