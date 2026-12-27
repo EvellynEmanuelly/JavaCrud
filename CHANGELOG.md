@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.2.2 — 2026-12-27
+
+- Retirada a faixa vermelha "SIMULADOR" do simulador e da imagem do card no portfólio; o aviso de que é um simulador continua em nota discreta no simulador e no texto do card.
+
 ## v1.2.1 — 2026-12-27
 
 - Simulador: **lista de alunos filtrável** por nome (sem acento), idade (faixa de/até — mesmo número nos dois = idade exata) e curso (lista de cursos cadastrados), filtros combináveis com botão limpar e contador de resultados.
